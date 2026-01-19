@@ -1,0 +1,29 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.sqlite3
+db.sqlite3
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Django static and media
+staticfiles/
+media/
+
+# Environment and config
+.env
+.env.*
+
+# IDE and OS files
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+
+# Migrations cache (optional - keep files, ignore pyc)
+*/migrations/__pycache__/
+
